@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/storage.ts","./src/theme.ts","./src/types.ts","./src/vite-env.d.ts","./src/weatherApi.ts","./src/weatherIcons.ts","./src/components/BottomBar.tsx","./src/components/CityDropdown.tsx","./src/components/Onboarding.tsx","./src/components/SettingsScreen.tsx","./src/components/WeatherScreen.tsx"],"version":"5.9.3"}
